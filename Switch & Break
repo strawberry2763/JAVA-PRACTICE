@@ -1,0 +1,42 @@
+import java.util.Scanner;
+public class lovely {
+    public static void main(String[]args){
+        Scanner sc= new Scanner(System.in);
+        System.out.println("Enter your 1st number: ");
+        double a= sc.nextDouble();
+
+         System.out.println("Enter operator (+, - ,* ,/):");
+          char op=sc.next().charAt(0);
+          System.out.println("Enter your 2nd num:" );
+          double b= sc.nextDouble();
+          double results;
+          switch(op){
+            case '+':
+                results=a+b;
+                System.out.println("Results:"+ results);
+                break;
+            case '-':
+                results=a-b;
+                System.out.println("Results:"+ results);
+                break;
+            case '*':
+                 results=a*b;
+                 System.out.println("Results:"+ results);
+                 break;
+            case '/':
+                if(b==0){
+                    System.out.println("Can't be divide by zero you stupid!");
+                } else{
+                    results=a/b;
+                    System.out.println("Results:"+ results);
+                }
+                break;
+            default:
+                System.out.println("Invalid Operator");
+
+          }
+
+
+
+    }
+}
